@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/qq1339967840/douding-fx",
+  "sha256": {
+    "sfx/index.js": "5d51d48334e181fa1c02b040aa1a1d94c7859201898132443a500ce0a5931533",
+    "sfx/index.d.ts": "397912b6fd4610c992853fc82e267e253d0d10eea34733030ebb85e031871d5b",
+    "music/index.js": "ae3ab58fab90b6d14b6c68ad98e95ddbd04ec2f737ef72f9db24bf4402ca98dc",
+    "music/index.d.ts": "3add83d5deb30de02edad3a83a71e5c3b3f92581809e544620b304711763a0b4",
+    "particles/index.js": "92bff0d491c63bb8370167b37f66932442d003e317252fa2e9470e57f410584d",
+    "particles/index.d.ts": "69f2ba15a220c657d490339efc7fa715b6034f5096074eb858aa0ede3bed1171"
+  }
+}
