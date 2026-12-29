@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆丁 · 开始使用</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 20% 15%,#1d4948,transparent 55%),#0b1b29;color:#e8f4df;font:16px/1.7 "Microsoft YaHei",sans-serif;margin:0}
+main{width:min(1120px,92%);margin:4vh auto}section{position:relative;border:1px solid #436765;border-radius:24px;background:#112b38;overflow:hidden}
+header{padding:clamp(22px,4vw,50px);background:linear-gradient(90deg,#0d2432 5%,#0d2432ef 43%,#0d24321a 78%),url(douding/docs/title.png) center 51% / cover}
+h1{margin:5px 0;font-size:clamp(30px,4vw,52px);letter-spacing:3px}h1 span{color:#ffe499}small{font-weight:bold;color:#98e5c5;letter-spacing:2px}
+p{max-width:465px;color:#c1d9d5;margin:6px 0 22px}a{color:#9de5ca;text-decoration:none}a:hover,a:focus{color:#ffe7a6;text-decoration:underline}
+.play{background:#ffda80;color:#263838!important;padding:10px 25px;display:inline-block;border-radius:13px;font-size:18px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}
+article{background:#15313c;border-radius:18px;padding:20px 23px;border:1px solid #355662}
+article p,footer{font-size:14px;margin:8px 0 14px;color:#b4cecb}
+h2{font-size:20px;margin:0 0 12px;color:#ffdf94}nav{display:flex;flex-wrap:wrap;gap:8px 19px}article a{display:block;font-weight:bold;line-height:2.1}
+footer{padding:0 4px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}header{background-image:linear-gradient(#0d2432de,#0d2432ed),url(douding/docs/title.png)}}
+</style></head>
+<body><main>
+<section><header><small>DOUDING　/　0.2.0　·　离线版</small>
+<h1><span>豆丁</span>　夜巡温室</h1>
+<p>选一位小园丁，穿过虫群收集星露。把蜂蜜放在两把武器之间，等到月光最亮时挑战温室首领。</p>
+<a href="douding/play.html" class="play">进入游戏　→</a>
+<p style="margin:18px 0 0;font-size:14px">WASD 或方向键移动　空格冲刺　Esc 暂停<br>F2 查看判定范围　M 静音</p></header></section>
+<div class="grid">
+<article><h2>01　制作新内容</h2>
+<p>在游戏「图鉴与试炼」中导入 examples 目录的 night-market.json。关闭前请导出自建内容。</p>
+<a href="douding/docs/editor.png">查看场地编辑示意图</a>
+<a href="douding/docs/shop.png">查看花架与相邻加成</a>
+<a href="douding/examples/night-market.json" download>保存晨雾花园示例包</a>
+</article>
+<article><h2>02　尺寸与判定</h2>
+<p>按 1280 × 720 制作，母版建议 2×。拖动角色比较碰撞和武器距离，再保存 PNG。</p>
+<a href="douding/scale.html">打开尺寸对照台　→</a>
+<nav><a href="douding/docs/map-scale.png">场地图纸</a><a href="douding/docs/sprite-scale.png">角色图纸</a></nav>
+<a href="douding/docs/item-scale.png">武器与增益芽图纸</a>
+</article>
+<article><h2>03　声音与特效</h2>
+<p>试听三首场景音乐、十八种音效。修改粒子参数并导出透明帧图，供其他项目使用。</p>
+<a href="douding-fx/index.html">打开素材工坊　→</a>
+<nav><a href="douding-fx/music/preview.html">配乐</a><a href="douding-fx/sfx/preview.html">音效</a><a href="douding-fx/particles/preview.html">粒子</a></nav>
+</article></div>
+<footer>离线文档放在 douding/docs 中，使用文本编辑器打开 .md 文件即可。下方链接可在线阅读。</footer>
+<nav>
+<a href="https://github.com/qq1339967840/douding/blob/main/docs/reference-analysis.md">参考分析</a>
+<a href="https://github.com/qq1339967840/douding/blob/main/docs/authoring.md">创作手册</a>
+<a href="https://github.com/qq1339967840/douding/blob/main/docs/dimensions.md">尺寸标准</a>
+<a href="https://github.com/qq1339967840/douding/blob/main/docs/architecture.md">代码架构</a>
+<a href="https://github.com/qq1339967840/douding/blob/main/docs/roadmap.md">后续开发</a>
+<a href="https://github.com/qq1339967840/douding">游戏仓库</a>
+<a href="https://github.com/qq1339967840/douding-fx">素材仓库</a>
+</nav></main></body></html>
