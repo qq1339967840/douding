@@ -1,0 +1,9 @@
+{
+  "id": "pollen",
+  "name": "花粉",
+  "stat": "pulse",
+  "value": 0.65,
+  "price": 9,
+  "tint": "#f8a5da",
+  "tip": "盛放范围 +20%，伤害 +65%"
+}

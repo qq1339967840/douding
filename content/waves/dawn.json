@@ -1,0 +1,19 @@
+{
+  "id": "dawn",
+  "name": "黎明守卫",
+  "duration": 0,
+  "interval": 3.6,
+  "limit": 6,
+  "spawns": [
+    {
+      "monster": "beetle",
+      "weight": 5,
+      "after": 2
+    },
+    {
+      "monster": "shade",
+      "weight": 2,
+      "after": 6
+    }
+  ]
+}

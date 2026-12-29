@@ -1,0 +1,19 @@
+{
+  "id": "first",
+  "name": "露珠初醒",
+  "duration": 21,
+  "interval": 1.12,
+  "limit": 14,
+  "spawns": [
+    {
+      "monster": "beetle",
+      "weight": 8,
+      "after": 0
+    },
+    {
+      "monster": "shade",
+      "weight": 1,
+      "after": 9
+    }
+  ]
+}

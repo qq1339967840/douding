@@ -1,0 +1,29 @@
+{
+  "id": "swarm",
+  "name": "蜂群过境",
+  "duration": 25,
+  "interval": 0.9,
+  "limit": 20,
+  "spawns": [
+    {
+      "monster": "beetle",
+      "weight": 6,
+      "after": 0
+    },
+    {
+      "monster": "sting",
+      "weight": 3,
+      "after": 0
+    },
+    {
+      "monster": "cap",
+      "weight": 2,
+      "after": 6
+    },
+    {
+      "monster": "shade",
+      "weight": 2,
+      "after": 12
+    }
+  ]
+}

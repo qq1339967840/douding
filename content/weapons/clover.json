@@ -1,0 +1,14 @@
+{
+  "id": "clover",
+  "name": "四叶轮",
+  "style": "orbit",
+  "power": 14,
+  "period": 0.51,
+  "range": 97,
+  "count": 3,
+  "spread": 0,
+  "pierce": 0,
+  "price": 14,
+  "tint": "#5fface",
+  "tip": "三枚叶刃围绕你旋转。"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sickle",
+  "name": "月牙镰",
+  "style": "sweep",
+  "power": 33,
+  "period": 0.66,
+  "range": 133,
+  "count": 1,
+  "spread": 0,
+  "pierce": 0,
+  "price": 10,
+  "tint": "#ffe089",
+  "tip": "横扫身边大片扇形区域。"
+}

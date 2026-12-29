@@ -1,0 +1,14 @@
+{
+  "id": "mint",
+  "name": "青芽",
+  "sprite": "sprout",
+  "role": "薄荷射手",
+  "trait": "每次盛放额外恢复 3 点生命。",
+  "hp": 96,
+  "speed": 224,
+  "dash": 2.2,
+  "weapon": "seed",
+  "passive": "bloomHeal",
+  "value": 3,
+  "tint": "#9ce96c"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "beetle",
+  "name": "壳壳",
+  "sprite": "bug",
+  "brain": "chase",
+  "r": 21,
+  "hp": 22,
+  "speed": 83,
+  "power": 9,
+  "reward": 1,
+  "tip": "径直追来，挤成一团再用盛放清场。"
+}

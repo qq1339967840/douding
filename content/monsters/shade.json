@@ -1,0 +1,12 @@
+{
+  "id": "shade",
+  "name": "灯笼灵",
+  "sprite": "wisp",
+  "brain": "weave",
+  "r": 18,
+  "hp": 22,
+  "speed": 123,
+  "power": 10,
+  "reward": 2,
+  "tip": "曲线接近，留好冲刺距离。"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "moss",
+  "name": "苔壳蜗",
+  "sprite": "slug",
+  "brain": "trail",
+  "r": 24,
+  "hp": 48,
+  "speed": 62,
+  "power": 10,
+  "reward": 2,
+  "tip": "身后留下孢子，别绕着它打转。"
+}

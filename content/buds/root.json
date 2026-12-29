@@ -1,0 +1,9 @@
+{
+  "id": "root",
+  "name": "气根",
+  "stat": "stride",
+  "value": 0.15,
+  "price": 7,
+  "tint": "#88d7ff",
+  "tip": "移动速度 +15%"
+}

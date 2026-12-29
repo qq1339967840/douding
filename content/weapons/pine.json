@@ -1,0 +1,14 @@
+{
+  "id": "pine",
+  "name": "松针簇",
+  "style": "bolt",
+  "power": 10,
+  "period": 0.86,
+  "range": 332,
+  "count": 5,
+  "spread": 0.21,
+  "pierce": 0,
+  "price": 12,
+  "tint": "#ffab67",
+  "tip": "五向散射，贴近可多次命中。"
+}

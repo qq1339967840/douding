@@ -1,0 +1,28 @@
+{
+  "id": "garden",
+  "name": "月光温室",
+  "theme": "moon",
+  "boss": "luna",
+  "tip": "两座花圃之间留有宽阔的回旋空间。",
+  "obstacles": [
+    {
+      "x": 340,
+      "y": 264,
+      "r": 47
+    },
+    {
+      "x": 940,
+      "y": 476,
+      "r": 47
+    }
+  ],
+  "waves": [
+    "first",
+    "swarm",
+    "mist",
+    "siege",
+    "dawn"
+  ],
+  "danger": 1,
+  "tint": "#90ebce"
+}

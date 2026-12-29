@@ -1,0 +1,9 @@
+{
+  "id": "sap",
+  "name": "树脂",
+  "stat": "range",
+  "value": 0.32,
+  "price": 7,
+  "tint": "#e5f381",
+  "tip": "相邻武器范围 +32%"
+}

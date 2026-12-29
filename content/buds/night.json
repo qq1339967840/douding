@@ -1,0 +1,9 @@
+{
+  "id": "night",
+  "name": "夜露",
+  "stat": "crit",
+  "value": 0.27,
+  "price": 9,
+  "tint": "#b9adff",
+  "tip": "相邻武器暴击率 +27%"
+}

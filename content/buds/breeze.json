@@ -1,0 +1,9 @@
+{
+  "id": "breeze",
+  "name": "春风",
+  "stat": "haste",
+  "value": 0.32,
+  "price": 8,
+  "tint": "#80edbe",
+  "tip": "相邻武器攻速 +32%"
+}

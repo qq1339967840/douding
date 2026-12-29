@@ -1,0 +1,12 @@
+{
+  "id": "sting",
+  "name": "刺针蜂",
+  "sprite": "bee",
+  "brain": "charge",
+  "r": 18,
+  "hp": 23,
+  "speed": 99,
+  "power": 13,
+  "reward": 2,
+  "tip": "金线锁定后直冲，向侧面移动。"
+}

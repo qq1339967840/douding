@@ -1,0 +1,14 @@
+{
+  "id": "seed",
+  "name": "豌豆弩",
+  "style": "bolt",
+  "power": 15,
+  "period": 0.42,
+  "range": 440,
+  "count": 1,
+  "spread": 0,
+  "pierce": 0,
+  "price": 10,
+  "tint": "#adf177",
+  "tip": "自动瞄准最近目标，单体速射。"
+}

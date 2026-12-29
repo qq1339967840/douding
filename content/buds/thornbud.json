@@ -1,0 +1,9 @@
+{
+  "id": "thornbud",
+  "name": "刺芽",
+  "stat": "thorns",
+  "value": 13,
+  "price": 7,
+  "tint": "#ff977c",
+  "tip": "冲刺伤害 +13"
+}

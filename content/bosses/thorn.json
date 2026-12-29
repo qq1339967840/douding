@@ -1,0 +1,43 @@
+{
+  "id": "thorn",
+  "name": "荆棘花后",
+  "sprite": "rose",
+  "r": 67,
+  "hp": 1720,
+  "speed": 57,
+  "power": 17,
+  "tip": "沿场地边缘移动，花圈落地前离开。",
+  "phases": [
+    {
+      "at": 1,
+      "interval": 2.75,
+      "pattern": [
+        "rain",
+        "fan",
+        "quake"
+      ]
+    },
+    {
+      "at": 0.6,
+      "interval": 2.1,
+      "pattern": [
+        "summon",
+        "rain",
+        "ring",
+        "quake"
+      ],
+      "summon": "cap"
+    },
+    {
+      "at": 0.27,
+      "interval": 1.68,
+      "pattern": [
+        "rain",
+        "dash",
+        "fan",
+        "quake",
+        "ring"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cap",
+  "name": "斑点伞",
+  "sprite": "shroom",
+  "brain": "shoot",
+  "r": 23,
+  "hp": 32,
+  "speed": 59,
+  "power": 10,
+  "reward": 2,
+  "tip": "停下后发射三枚散射孢子。"
+}

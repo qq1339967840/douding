@@ -1,0 +1,9 @@
+{
+  "id": "shellbud",
+  "name": "栗壳",
+  "stat": "guard",
+  "value": 0.17,
+  "price": 9,
+  "tint": "#fdcc99",
+  "tip": "受到伤害降低 17%"
+}

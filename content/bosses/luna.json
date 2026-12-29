@@ -1,0 +1,43 @@
+{
+  "id": "luna",
+  "name": "眠月蛾",
+  "sprite": "moth",
+  "r": 65,
+  "hp": 1550,
+  "speed": 63,
+  "power": 16,
+  "tip": "穿过弹幕的空隙。银线锁定时横向冲刺。",
+  "phases": [
+    {
+      "at": 1,
+      "interval": 2.65,
+      "pattern": [
+        "fan",
+        "dash",
+        "ring"
+      ]
+    },
+    {
+      "at": 0.55,
+      "interval": 2.12,
+      "pattern": [
+        "ring",
+        "summon",
+        "dash",
+        "fan",
+        "rain"
+      ],
+      "summon": "sting"
+    },
+    {
+      "at": 0.23,
+      "interval": 1.63,
+      "pattern": [
+        "dash",
+        "ring",
+        "rain",
+        "fan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "guard",
+  "name": "盾角将",
+  "sprite": "shell",
+  "brain": "tank",
+  "r": 32,
+  "hp": 110,
+  "speed": 56,
+  "power": 16,
+  "reward": 4,
+  "tip": "体型大且耐打，蓄力时尽快离开红圈。"
+}

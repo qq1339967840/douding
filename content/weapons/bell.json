@@ -1,0 +1,14 @@
+{
+  "id": "bell",
+  "name": "露铃草",
+  "style": "chain",
+  "power": 21,
+  "period": 0.72,
+  "range": 352,
+  "count": 3,
+  "spread": 0,
+  "pierce": 0,
+  "price": 13,
+  "tint": "#79e6ff",
+  "tip": "电弧在近邻之间跳跃三次。"
+}

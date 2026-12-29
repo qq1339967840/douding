@@ -1,0 +1,14 @@
+{
+  "id": "iris",
+  "name": "贯星鸢尾",
+  "style": "bolt",
+  "power": 32,
+  "period": 1.06,
+  "range": 590,
+  "count": 1,
+  "spread": 0,
+  "pierce": 4,
+  "price": 14,
+  "tint": "#d2a1ff",
+  "tip": "长距离穿透一列敌人。"
+}

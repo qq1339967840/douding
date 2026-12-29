@@ -1,0 +1,9 @@
+{
+  "id": "nectar",
+  "name": "蜂蜜",
+  "stat": "power",
+  "value": 0.36,
+  "price": 8,
+  "tint": "#ffc755",
+  "tip": "相邻武器伤害 +36%"
+}

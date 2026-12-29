@@ -1,0 +1,14 @@
+{
+  "id": "rain",
+  "name": "小满",
+  "sprite": "dew",
+  "role": "露水法师",
+  "trait": "拾取范围增加 55%，提前两颗露珠盛放。",
+  "hp": 82,
+  "speed": 237,
+  "dash": 2.35,
+  "weapon": "bell",
+  "passive": "dewAffinity",
+  "value": 1.55,
+  "tint": "#83d8ff"
+}

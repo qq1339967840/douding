@@ -1,0 +1,14 @@
+{
+  "id": "pepper",
+  "name": "椒粒",
+  "sprite": "ember",
+  "role": "烈焰斗士",
+  "trait": "冲刺掠过敌人时造成双倍伤害。",
+  "hp": 124,
+  "speed": 210,
+  "dash": 1.72,
+  "weapon": "sickle",
+  "passive": "dashDamage",
+  "value": 2,
+  "tint": "#ff9163"
+}
