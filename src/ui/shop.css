@@ -1,0 +1,372 @@
+/* Shop coordinates use the game's 1280 × 720 logical stage. */
+.shop.sheet {
+  width: 1104px;
+  height: 654px;
+  padding: 24px 38px 27px;
+  font-variant-numeric: tabular-nums;
+}
+.shop .shophead {
+  height: 72px;
+  gap: 22px;
+}
+.shop .shop-title {
+  flex: none;
+}
+.shop .shop-title small {
+  font-size: 15px;
+}
+.shop .shop-title h1 {
+  line-height: 1.32;
+}
+.shop-next {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  padding: 3px 21px 5px 8px;
+  background: linear-gradient(115deg, #193a41, #112e39);
+  box-shadow: inset 0 1px #819f903b;
+  border: 1px solid #416160;
+  border-radius: 18px;
+  min-width: 209px;
+  max-width: 275px;
+}
+.shop-next canvas {
+  flex: none;
+}
+.shop-next div {
+  min-width: 0;
+}
+.shop-next small {
+  display: block;
+  font-size: 14px;
+  padding-bottom: 2px;
+}
+.shop-next b {
+  display: block;
+  color: var(--mint);
+  font-size: 17px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shop-next.is-boss b {
+  color: #ffbb96;
+}
+.shop-next.is-boss {
+  background: linear-gradient(115deg, #3a3945, #262f42);
+  border-color: #80595a;
+}
+.shop .funds {
+  margin: 0;
+  white-space: nowrap;
+}
+.shop .funds strong {
+  margin: 0 0 0 13px;
+}
+.shop .shophead .round {
+  flex: none;
+}
+.shop .offers {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  height: 242px;
+  margin-top: 17px;
+  gap: 18px;
+}
+.shop-card {
+  height: 242px;
+  min-width: 0;
+  border-radius: 22px;
+}
+.shop-card:focus-visible {
+  outline: 3px solid #fff3a2;
+  outline-offset: 3px;
+}
+.shop .offer {
+  width: 100%;
+  height: 100%;
+  justify-content: flex-end;
+  padding: 7px 13px 12px;
+  background:
+    radial-gradient(
+      ellipse at 50% 23%,
+      color-mix(in srgb, var(--tint) 17%, transparent),
+      transparent 57%
+    ),
+    linear-gradient(#20434b, #142f40);
+  box-shadow:
+    0 5px 0 #071b28,
+    inset 0 2px #ffffff10;
+}
+.shop .offer canvas {
+  margin: -9px 0 -6px;
+}
+.shop .offer b {
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  line-height: 1.32;
+}
+.shop .offer span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  min-height: 0;
+  max-height: 44px;
+  overflow: hidden;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 22px;
+  margin: auto 0;
+}
+.shop .offer strong {
+  min-height: 36px;
+  padding: 7px 0;
+  flex: none;
+}
+.shop .offer strong i {
+  width: 1px;
+  height: 15px;
+  background: currentColor;
+  opacity: 0.4;
+  margin: 0 6px;
+}
+.shop .offer:disabled {
+  opacity: 0.86;
+  pointer-events: none;
+}
+.shop .shop-card[tabindex] {
+  cursor: not-allowed;
+}
+.shop .shop-card[tabindex]:is(:hover, :focus-visible) .offer {
+  border-color: #e5cd92;
+  opacity: 1;
+}
+.shop .offer:disabled strong {
+  color: #ffc2a4;
+  background: #382f37cc;
+}
+.shop .sold {
+  gap: 12px;
+  background: #0d2836;
+  border: 2px dashed #4a7b73;
+  opacity: 0.7;
+  color: #9bd9b6;
+}
+
+.shop .arrange {
+  display: grid;
+  grid-template-columns: 594px minmax(0, 1fr);
+  gap: 26px;
+  margin-top: 21px;
+  height: 155px;
+}
+.shop .rack-head {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  white-space: nowrap;
+}
+.shop .rack-head h3 {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+}
+.shop .rack-head small {
+  color: #adcac8;
+  font-size: 15px;
+  margin-left: 14px;
+}
+.shop .rack-head .shop-target {
+  color: var(--gold);
+  margin-left: auto;
+}
+.shop .rack-head button {
+  font-size: 15px;
+  margin-left: auto;
+  border-radius: 11px;
+  padding: 7px 13px;
+  color: #ffdaa1;
+  border-color: #826954;
+  background: #433b36;
+}
+.shop .rack-head button:disabled {
+  opacity: 0.8;
+  color: #bebeb8;
+  background: #263c41;
+  border-color: #456469;
+}
+.shop .slots {
+  gap: 21px;
+  align-items: center;
+}
+.shop .slot {
+  height: 106px;
+  width: 102px;
+  border-width: 2px;
+  padding: 0 3px 8px;
+  overflow: visible;
+  background: linear-gradient(160deg, #1e4150, #102b3a);
+  box-shadow:
+    0 4px #071b27,
+    inset 0 2px #badacf0a;
+}
+.shop .slot:hover:not(:disabled),
+.shop .slot:active:not(:disabled) {
+  transform: none;
+}
+.shop .slot-id {
+  position: absolute;
+  top: 6px;
+  left: 9px;
+  font:
+    600 13px/1.2 Consolas,
+    monospace;
+  color: #a4c6c5;
+}
+.shop .slot-name {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shop .slot-ghost {
+  width: 68px;
+  height: 68px;
+}
+.shop .slot:after {
+  width: 21px;
+  height: 2px;
+  background: #466d73;
+  right: -23px;
+  top: calc(50% - 1px);
+}
+.shop .slot:is(.to-left, .to-right):after {
+  height: 13px;
+  top: calc(50% - 6px);
+  background: #73b799;
+  clip-path: polygon(0 38%, 55% 38%, 55% 3%, 100% 50%, 55% 97%, 55% 62%, 0 62%);
+}
+.shop .slot.to-left:after {
+  transform: scaleX(-1);
+}
+.shop .slot.lit:after {
+  background: #bcff9e;
+}
+.shop .slot.benefit,
+.shop .slot.boosting {
+  border-color: #a6ea9e;
+  background: linear-gradient(155deg, #356048, #164241);
+  box-shadow:
+    0 4px 0 #0a2730,
+    inset 0 0 26px #a4ee8b15,
+    0 0 16px #7eea921a;
+  color: #d8ffc4;
+}
+.shop .slot.benefit:before {
+  content: '↑';
+  position: absolute;
+  top: 3px;
+  right: 7px;
+  font-size: 18px;
+  color: #bcff9e;
+}
+.shop .slot.suggested:before {
+  content: '推荐';
+  position: absolute;
+  right: 8px;
+  top: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #b2efae;
+}
+.shop .slot.suggested .empty {
+  color: #a2e6af;
+}
+.shop .slot.inspected {
+  border-color: #aceed5;
+}
+.shop .slot.projected {
+  background: linear-gradient(160deg, #276055, #123f44);
+  border-color: #aaffd9;
+  border-style: dashed;
+  color: #c5ffe4;
+}
+.shop .slot.picked .slot-id {
+  color: #ffe6a6;
+}
+.shop .gearInfo {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 18px;
+  gap: 7px;
+  justify-content: center;
+  background: linear-gradient(135deg, #0c2834c9, #0b202ec9);
+  overflow: hidden;
+  line-height: 1.4;
+  font-size: 16px;
+}
+.shop .gearInfo .inspect-heading,
+.shop .stat-row,
+.shop .weapon-stats > div {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 0;
+}
+.shop .gearInfo .inspect-heading {
+  margin-bottom: 2px;
+}
+.shop .gearInfo .inspect-heading b,
+.shop .stat-row > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shop .inspect-heading small {
+  margin-left: 0;
+  white-space: nowrap;
+  color: #a5e6c6;
+  border-radius: 8px;
+  background: #234744;
+  padding: 3px 9px;
+}
+.shop .weapon-stats {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  gap: 4px 16px;
+}
+.shop .gearInfo em {
+  color: #e9f4df;
+  font-weight: 700;
+  font-style: normal;
+  white-space: nowrap;
+}
+.shop .shop-delta {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  gap: 5px;
+  color: #a4bdc4;
+}
+.shop .shop-delta em,
+.shop .shop-delta svg {
+  color: #b4fa9a;
+}
+.shop .shop-hint {
+  font-size: 15px;
+  color: #a6c5be;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shop .shop-warning {
+  color: #ffce96;
+  font-weight: bold;
+}
+.shop .footer {
+  margin-top: 24px;
+}

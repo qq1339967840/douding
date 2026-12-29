@@ -1,0 +1,142 @@
+{
+  "format": "douding-pack/v1",
+  "tables": {
+    "maps": [
+      {
+        "id": "morning",
+        "name": "晨雾花园",
+        "theme": "lake",
+        "boss": "orchid",
+        "tip": "先迎战露甲虫，再直面兰花女王。",
+        "obstacles": [
+          {
+            "x": 374,
+            "y": 367,
+            "r": 55
+          },
+          {
+            "x": 906,
+            "y": 367,
+            "r": 55
+          }
+        ],
+        "waves": [
+          "haze",
+          "dawn"
+        ],
+        "danger": 0.86,
+        "tint": "#8eece5"
+      }
+    ],
+    "waves": [
+      {
+        "id": "haze",
+        "name": "雾气初升",
+        "duration": 20,
+        "limit": 12,
+        "interval": 1.26,
+        "spawns": [
+          {
+            "monster": "mist-bug",
+            "weight": 4,
+            "after": 0
+          },
+          {
+            "monster": "sting",
+            "weight": 2,
+            "after": 7
+          }
+        ]
+      }
+    ],
+    "bosses": [
+      {
+        "id": "orchid",
+        "name": "雾兰女王",
+        "sprite": "rose",
+        "r": 62,
+        "hp": 565,
+        "speed": 54,
+        "power": 12,
+        "tip": "召唤前绕圈清场，第二阶段留意扇射。",
+        "phases": [
+          {
+            "at": 1,
+            "interval": 3.1,
+            "pattern": [
+              "summon",
+              "rain"
+            ],
+            "summon": "mist-bug"
+          },
+          {
+            "at": 0.55,
+            "interval": 2.55,
+            "pattern": [
+              "fan",
+              "dash",
+              "ring"
+            ]
+          }
+        ]
+      }
+    ],
+    "monsters": [
+      {
+        "id": "mist-bug",
+        "name": "露甲虫",
+        "sprite": "bug",
+        "brain": "weave",
+        "r": 20,
+        "hp": 17,
+        "speed": 87,
+        "power": 8,
+        "reward": 2,
+        "tip": "带着露水曲线靠近，注意侧翼。"
+      }
+    ],
+    "heroes": [
+      {
+        "id": "jade",
+        "name": "翠芽",
+        "sprite": "sprout",
+        "role": "雾中园丁",
+        "trait": "盛放时恢复 4 点生命。",
+        "hp": 92,
+        "speed": 228,
+        "dash": 1.95,
+        "weapon": "fern",
+        "passive": "bloomHeal",
+        "value": 4,
+        "tint": "#b7f8a7"
+      }
+    ],
+    "weapons": [
+      {
+        "id": "fern",
+        "name": "蕨叶箭",
+        "style": "bolt",
+        "power": 12,
+        "period": 0.49,
+        "range": 411,
+        "count": 2,
+        "spread": 0.085,
+        "pierce": 1,
+        "price": 12,
+        "tint": "#96f8b3",
+        "tip": "两发穿透蕨叶，适合中近距离。"
+      }
+    ],
+    "buds": [
+      {
+        "id": "stem",
+        "name": "新枝",
+        "stat": "haste",
+        "value": 0.26,
+        "price": 6,
+        "tint": "#aef8b8",
+        "tip": "相邻武器攻速 +26%"
+      }
+    ]
+  }
+}

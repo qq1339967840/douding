@@ -1,10 +1,12 @@
 {
   "name": "douding",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "豆丁 · 夜巡温室 | 可离线游玩的模块化生存构筑原型",
-  "engines": {"node": ">=22"},
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "check": "node tools/check.mjs",
     "test": "node --test tests/*.test.js",
@@ -12,7 +14,14 @@
     "dev": "node tools/dev.mjs",
     "new": "node tools/new.mjs",
     "sync:fx": "node tools/sync-fx.mjs",
-    "verify": "npm run check && npm test && npm run build"
+    "verify": "npm run check && npm test && npm run build",
+    "pack:check": "node tools/pack.mjs",
+    "balance": "node tools/balance.mjs",
+    "release": "npm run verify && node tools/release.mjs",
+    "test:browser": "npm run build && node tests/browser/prepare.mjs && node tests/browser/scale.cjs && node tests/browser/flow.cjs && node tests/browser/studio.cjs && node tests/browser/shop.mjs"
   },
-  "devDependencies": { "esbuild": "0.25.12" }
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.58.2"
+  }
 }

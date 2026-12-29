@@ -1,0 +1,311 @@
+/* All editor controls operate in the same 1280 × 720 coordinate space as the game. */
+.lab,
+.creator {
+  position: relative;
+}
+.lab .packBar {
+  position: absolute;
+  right: 103px;
+  top: 34px;
+  display: flex;
+  gap: 10px;
+}
+.packBar button {
+  border-radius: 12px;
+  padding: 9px 15px;
+  font-size: 15px;
+}
+.packNotice {
+  position: absolute;
+  top: 410px;
+  left: 49px;
+  max-width: 430px;
+  background: #09222bf7;
+  border: 1px solid #8ee3bb83;
+  padding: 11px 19px;
+  border-radius: 14px;
+  color: #c4f2ac;
+  box-shadow: 0 6px 20px #00162760;
+  font-size: 15px;
+  line-height: 1.5;
+  pointer-events: none;
+  max-height: 86px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.lab .dossier p {
+  max-height: 55px;
+  overflow: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.lab .library b {
+  max-height: 58px;
+  max-width: 105px;
+  line-height: 1.3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.lab .dossier h2 {
+  font-size: 21px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.creator {
+  width: 1148px;
+  max-height: 666px;
+  height: 645px;
+  overflow: hidden;
+  padding: 26px 37px;
+}
+.creator header {
+  margin-bottom: 17px;
+}
+.atelier {
+  display: grid;
+  grid-template-columns: 512px 1fr;
+  gap: 27px;
+  height: 445px;
+}
+.previewPane,
+.fieldsWrap {
+  min-width: 0;
+}
+.previewPane {
+  position: relative;
+}
+#preview {
+  width: 512px;
+  height: 288px;
+  display: block;
+  border-radius: 20px;
+  box-shadow:
+    0 0 0 1.5px #669b98,
+    0 4px 0 #091e2c;
+  touch-action: none;
+}
+#preview:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.previewSummary,
+.creator .error {
+  font-size: 15px;
+  line-height: 1.52;
+  margin-top: 14px;
+  color: #abd4d0;
+  overflow-wrap: anywhere;
+}
+.creator .error {
+  color: #ffc49c;
+  max-height: 57px;
+  overflow: auto;
+  margin: 8px 0 0;
+}
+.mapbar,
+.fieldBar,
+.fieldBar > div,
+.cast,
+.castRow,
+.phaseHead,
+.waveRow,
+.routeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mapbar {
+  margin-top: 16px;
+  justify-content: space-between;
+}
+.mapbar label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+}
+.mapbar output {
+  font-size: 16px;
+  width: 57px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.mapbar input {
+  width: 150px;
+  margin: 0;
+}
+.atelier button {
+  padding: 8px 13px;
+  border-radius: 11px;
+  font-size: 15px;
+  gap: 6px;
+}
+.fieldBar {
+  justify-content: space-between;
+  height: 42px;
+  margin: 0 0 10px;
+}
+.fieldBar code {
+  font:
+    600 16px Consolas,
+    monospace;
+  letter-spacing: 0.5px;
+  color: #80d9c1;
+}
+.fieldsScroller {
+  height: 392px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 3px 11px 12px 3px;
+  touch-action: pan-y;
+}
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 15px;
+}
+.fieldGrid label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #c4dfd9;
+}
+.fieldGrid input,
+.fieldGrid select {
+  height: 39px;
+  min-width: 0;
+  width: 100%;
+  font-size: 16px;
+  background: #0a2431;
+  color: #f5f9eb;
+  border: 1px solid #41636b;
+  border-radius: 11px;
+  user-select: text;
+  padding: 6px 12px;
+  font-family: inherit;
+}
+.fieldGrid select {
+  cursor: pointer;
+}
+.fieldGrid input:disabled {
+  opacity: 0.6;
+}
+.fieldGrid input[type='color'] {
+  padding: 3px 7px;
+  cursor: pointer;
+}
+.fieldGrid .wideField,
+.compound {
+  grid-column: 1 / -1;
+}
+.fieldGrid .wideField {
+  margin-bottom: 5px;
+}
+.compound {
+  display: block;
+  padding: 8px 13px 13px;
+  min-width: 0;
+  border: 1px solid #44716d;
+  border-radius: 15px;
+  margin: 3px 0 0;
+}
+.compound legend {
+  font-size: 15px;
+  font-weight: 700;
+  color: #a6ebc9;
+  padding: 0 4px;
+}
+.waveRow,
+.routeRow,
+.phaseHead {
+  justify-content: space-between;
+}
+.waveRow {
+  align-items: flex-end;
+  margin-bottom: 12px;
+}
+.waveRow label {
+  flex: 1;
+}
+.waveRow label:first-child {
+  flex: 1.7;
+}
+.phaseBox {
+  margin: 5px 0 15px;
+  padding: 3px 0 14px;
+  border-bottom: 1px solid #4a6f70;
+}
+.phaseHead {
+  color: #ffda89;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.castRow {
+  flex-wrap: wrap;
+  margin-top: 12px;
+  gap: 8px;
+}
+.cast {
+  border: 1px solid #4f717b;
+  border-radius: 12px;
+  gap: 0;
+  background: #0b2634;
+}
+.cast select {
+  min-width: 76px;
+  width: auto;
+  border: 0;
+  border-radius: 12px;
+  height: 35px;
+  font-size: 15px;
+}
+.cast button {
+  padding: 6px 9px;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.routeRow {
+  margin: 6px 0 9px;
+}
+.routeRow select {
+  flex: 1;
+}
+.routeRow small:first-child {
+  min-width: 56px;
+}
+.addrow {
+  margin-top: 11px;
+}
+.creator .footer {
+  margin: 20px 0 0;
+  border-top: 1px solid #416066;
+  padding-top: 18px;
+}
+.creator .footer span {
+  color: #9ac6c2;
+  font-size: 15px;
+}
+.creator textarea {
+  display: block;
+  width: 100%;
+  height: 392px;
+  tab-size: 2;
+  touch-action: pan-y;
+}
+input:invalid {
+  border-color: #ee956e;
+}
+.fieldsScroller,
+.library,
+.modal,
+.list,
+.pauseInfo {
+  touch-action: pan-y;
+}
+.roster {
+  touch-action: pan-x;
+}
