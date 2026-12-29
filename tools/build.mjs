@@ -1,11 +1,23 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { resolve, dirname, relative, isAbsolute } from 'node:path'
 import { build } from 'esbuild'
 import { root,readContent } from './content.mjs'
 
 export async function bundle(){
   const raw=readContent()
   const result=await build({
+    plugins:[{
+      name:'local-runtime-only',
+      setup(builder){
+        builder.onResolve({filter:/.*/},({path,importer})=>{
+          const abs=resolve(importer?dirname(importer):root,path)
+          const local=relative(root,abs)
+          if(isAbsolute(local)||local.startsWith('..')||!abs.endsWith('.js')) throw Error('Only project JS can enter the offline build: '+path)
+          return {path:abs,namespace:'game'}
+        })
+        builder.onLoad({filter:/.*/,namespace:'game'},args=>({contents:readFileSync(args.path,'utf8'),loader:'js'}))
+      }
+    }],
     absWorkingDir:root,entryPoints:['src/main.js'],bundle:true,write:false,format:'iife',
     charset:'utf8',minify:true,target:'es2022',legalComments:'none',
     define:{__CONTENT__:JSON.stringify(raw),__VERSION__:JSON.stringify(JSON.parse(readFileSync(resolve(root,'package.json'),'utf8')).version)}

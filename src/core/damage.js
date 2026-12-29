@@ -47,7 +47,10 @@ export function bloom(s) {
 export function collect(s,dt) {
   const p=s.player
   const magnet=(p.dashing>0?202:96)*(s.hero.passive==='dewAffinity'?s.hero.value:1)
-  s.drops=s.drops.filter(d=>{
+  // Bloom can kill enemies mid-collection. Queue their drops for the next step.
+  const pending=s.drops
+  s.drops=[]
+  for(const d of pending){
     d.age+=dt
     const distance=dist(p,d)
     if(distance<=p.r+11){
@@ -56,12 +59,12 @@ export function collect(s,dt) {
       if(d.heal) p.hp=Math.min(s.hero.hp,p.hp+8)
       emit(s,d.heal?'heal':'pickup',d)
       if(++s.dew>=s.capacity)bloom(s)
-      return false
+      continue
     }
     if(distance<magnet || d.pulled){
       d.pulled=true
       stepToward(d,aim(d,p),Math.min(distance,dt*630))
     }
-    return d.age<26
-  })
+    if(d.age<26)s.drops.push(d)
+  }
 }

@@ -69,7 +69,7 @@ export function tick(s,input={x:0,y:0,dash:false},dt=STEP){
   s.enemies=s.enemies.filter(e=>e.hp>0)
   if(s.bossDefeated) {complete(s,true);return}
   if(s.wave.duration && s.clock+1e-8>=s.wave.duration) {
-    if(s.practice)complete(s,true)
+    if(s.practice && !s.practice.full)complete(s,true)
     else enterShop(s)
   }
 }

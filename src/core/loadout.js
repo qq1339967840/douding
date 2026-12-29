@@ -41,7 +41,7 @@ export function enterShop(s) {
   s.mode='shop'
   s.rerolls=0
   s.healed=false
-  s.coins+=6
+  s.coins+=10
   s.player.hp=Math.min(s.hero.hp,s.player.hp+Math.ceil(s.hero.hp*0.15))
   refill(s)
   emit(s,'level')
